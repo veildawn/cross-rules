@@ -1,7 +1,7 @@
 # =============================================
 # YouTube 规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-01-09
+# 更新日期: 2026-12-04
 # 
 # 节点要求: 普通代理节点即可
 # 解锁难度: ⭐ (简单)
@@ -18,10 +18,9 @@ DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
-DOMAIN-SUFFIX,ggpht.com
+DOMAIN,yt3.ggpht.com
+DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,gvt1.com
-DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-KEYWORD,youtube
 

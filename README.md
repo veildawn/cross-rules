@@ -48,11 +48,11 @@ cross-rules/
 
 | 文件 | 说明 |
 |------|------|
-| `mihomo/ai.list` | AI 网站与工具（不含 Claude，含 Meta Muse） |
+| `mihomo/ai.list` | OpenAI、Meta Muse 等 AI 平台（Google AI 见 `google.list`，Claude 见 `claude.list`） |
 | `mihomo/apple.list` | Apple 账户、iCloud 与 App Store |
 | `mihomo/claude.list` | Claude / Anthropic 独立规则 |
 | `mihomo/developer.list` | 程序员常用网站 |
-| `mihomo/google.list` | Google 核心服务、静态资源和分享短链 |
+| [`mihomo/google.list`](mihomo/google.list) | Google 搜索、Gmail、Drive、Gemini、AI Studio、Antigravity（反重力）、Firebase、Go 模块及 Google Fonts |
 | `mihomo/intl-dns.list` | 国际 DNS 服务 |
 | `mihomo/lan.list` | 局域网 IPv4/IPv6 |
 | `mihomo/media.list` | 媒体与资源站点 |
@@ -83,6 +83,9 @@ cross-rules/
 
 - Apple TV+ 放在 Apple iCloud 与 App Store 之前，让播放流优先匹配 Apple TV+ 规则。
 - Microsoft 365 放在 Steam 之前，让 OneDrive 和 SharePoint 的 Akamai 域名优先匹配 Microsoft 365 规则。
+- YouTube 和国际 DNS 放在 Google 之前，让 `youtubei.googleapis.com` 和 `dns.google.com` 等域名走各自的专用策略。Antigravity 的 IDE 安装包从 `edgedl.me.gvt1.com` 下载，走 Google 策略。[官方下载页](https://antigravity.google/download)
+
+原先通过 `ai.list` 或 `developer.list` 分流 Google 服务的配置，需要启用 `google.list`。示例中的 `Google` 填你为这些服务单独设置的策略组名。
 
 ```yaml
 rule-providers:
@@ -90,28 +93,44 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/claude.list"
+    url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/claude.list"
     path: ./ruleset/claude.list
     interval: 86400
   netflix:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/streaming/netflix.list"
+    url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/streaming/netflix.list"
     path: ./ruleset/netflix.list
     interval: 86400
   youtube:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/streaming/youtube.list"
+    url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/streaming/youtube.list"
     path: ./ruleset/youtube.list
+    interval: 86400
+  intl-dns:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/intl-dns.list"
+    path: ./ruleset/intl-dns.list
+    interval: 86400
+  google:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/google.list"
+    path: ./ruleset/google.list
     interval: 86400
 
 rules:
   - RULE-SET,claude,🤖 Claude
   - RULE-SET,netflix,🎬 Netflix
   - RULE-SET,youtube,📺 YouTube
+  - RULE-SET,intl-dns,🌐 DNS
+  - RULE-SET,google,Google
 ```
 
 ## 许可证

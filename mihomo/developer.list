@@ -1,7 +1,7 @@
 # =============================================
 # 程序员常用网站规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-11-22
+# 更新日期: 2026-12-04
 # =============================================
 
 # =============================================
@@ -64,14 +64,6 @@ DOMAIN-SUFFIX,rubygems.org
 # ---------------------------------------------
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,static.crates.io
-
-# ---------------------------------------------
-# Go Modules - Go 包管理
-# ---------------------------------------------
-DOMAIN-SUFFIX,proxy.golang.org
-DOMAIN-SUFFIX,sum.golang.org
-DOMAIN-SUFFIX,golang.org
-DOMAIN-SUFFIX,go.dev
 
 # ---------------------------------------------
 # Docker Hub - 容器镜像
@@ -219,13 +211,6 @@ DOMAIN-SUFFIX,fly.dev
 DOMAIN-SUFFIX,supabase.com
 DOMAIN-SUFFIX,supabase.co
 DOMAIN-SUFFIX,supabase.io
-
-# ---------------------------------------------
-# Firebase - Google 后端服务
-# ---------------------------------------------
-DOMAIN-SUFFIX,firebase.google.com
-DOMAIN-SUFFIX,firebaseio.com
-DOMAIN-SUFFIX,firebaseapp.com
 
 # ---------------------------------------------
 # Cloudflare - CDN/安全服务
@@ -437,13 +422,6 @@ DOMAIN-SUFFIX,unsplash.com
 # ---------------------------------------------
 DOMAIN-SUFFIX,fontawesome.com
 
-# ---------------------------------------------
-# Google Fonts - 字体服务
-# ---------------------------------------------
-DOMAIN-SUFFIX,fonts.google.com
-DOMAIN-SUFFIX,fonts.gstatic.com
-
-
 # =============================================
 # Expo - React Native 开发框架
 # =============================================
@@ -472,7 +450,7 @@ DOMAIN-SUFFIX,webshare.io
 
 # ---------------------------------------------
 # Ubiquiti / UniFi - 网络设备管理面板
-# (ui.com / ubnt.com 见上面 line 236/238, 此处不再重复)
+# 域名见上方的 Ubiquiti / UniFi 规则。
 # ---------------------------------------------
 
 # =============================================

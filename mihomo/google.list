@@ -1,13 +1,14 @@
 # =============================================
-# Google 规则集
+# Google 服务与开发工具规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-11-22
+# 更新日期: 2026-12-04
 # =============================================
 
 # =============================================
 # Google 核心域名
 # =============================================
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,google.com.hk
 DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,google.co.uk
@@ -52,6 +53,38 @@ DOMAIN-SUFFIX,googlecode.com
 DOMAIN-SUFFIX,googlecnapps.cn
 
 # =============================================
+# Gemini、AI Studio、DeepMind 与 Google Labs
+# gemini.google.com、aistudio.google.com 和 ai.google.dev 由上方的后缀规则覆盖。
+# Gemini API 和 Code Assist 共用 googleapis.com（含 generativelanguage 和 cloudcode-pa）。
+# =============================================
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,geminicli.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebooklm.google
+
+# =============================================
+# Antigravity（反重力）桌面端、IDE 与 CLI
+# 网页版 antigravity.google.com 和登录页 accounts.google.com 由 google.com 覆盖。
+# Google API 后缀覆盖 OAuth、cloudcode-pa.googleapis.com 和区域模型端点。
+# 安装包使用 storage.googleapis.com 和 edgedl.me.gvt1.com。
+# =============================================
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity-unleash.goog
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-auto-updater-insider-974169037036.us-central1.run.app
+DOMAIN,us-central1-apt.pkg.dev
+DOMAIN,us-central1-yum.pkg.dev
+
+# =============================================
 # Gmail / 邮件服务
 # =============================================
 DOMAIN-SUFFIX,gmail.com
@@ -89,7 +122,7 @@ DOMAIN,maps.gstatic.com
 DOMAIN,maps.app.goo.gl
 
 # =============================================
-# Google Cloud
+# Google Cloud 与 Firebase
 # =============================================
 DOMAIN-SUFFIX,cloud.google.com
 DOMAIN-SUFFIX,googlecloud.com
@@ -98,6 +131,21 @@ DOMAIN-SUFFIX,cloudfunctions.net
 DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,firebase.google.com
+DOMAIN-SUFFIX,firebase.studio
+DOMAIN-SUFFIX,firebase.tools
+DOMAIN-SUFFIX,cloudworkstations.dev
+DOMAIN-SUFFIX,firebasedatabase.app
+DOMAIN-SUFFIX,firebasestorage.app
+
+# =============================================
+# Go 模块代理与校验、Flutter 和 Dart 软件包
+# proxy.golang.org 和 sum.golang.org 由 golang.org 覆盖。
+# =============================================
+DOMAIN-SUFFIX,go.dev
+DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,flutter.dev
+DOMAIN-SUFFIX,dart.dev
+DOMAIN-SUFFIX,pub.dev
 
 # =============================================
 # Google Play
@@ -193,7 +241,6 @@ IP-CIDR6,2c0f:fb50::/32,no-resolve
 # 规则说明:
 # - DOMAIN-SUFFIX: 匹配域名后缀
 # - DOMAIN: 精确匹配完整域名
-# - DOMAIN-KEYWORD: 匹配域名关键词
 # - IP-CIDR: IPv4 地址段匹配
 # - IP-CIDR6: IPv6 地址段匹配
 #
@@ -203,10 +250,10 @@ IP-CIDR6,2c0f:fb50::/32,no-resolve
 #     type: http
 #     behavior: classical
 #     format: text
-#     url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/google.list"
+#     url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/google.list"
 #     path: ./ruleset/google.list
 #     interval: 86400
 #
 # rules:
-#   - RULE-SET,google,代理策略组
+#   - RULE-SET,google,Google
 # =============================================

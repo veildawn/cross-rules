@@ -1,7 +1,7 @@
 # =============================================
 # AI 网站与工具规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-11-24
+# 更新日期: 2026-12-04
 # =============================================
 
 # ---------------------------------------------
@@ -15,15 +15,6 @@ DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,azureedge.net
 DOMAIN-SUFFIX,cloudflare.net
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
-
-# ---------------------------------------------
-# Google AI - Gemini, Bard, AI Studio
-# ---------------------------------------------
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,deepmind.com
-DOMAIN-SUFFIX,deepmind.google
 
 # ---------------------------------------------
 # Microsoft Copilot - AI 助手 (Bing 主站国内可访问，仅代理 Copilot)

@@ -70,14 +70,17 @@
     ]
   },
   "mihomo/google.list": {
-    "title_zh": "Google 服务",
-    "title_en": "Google Services",
-    "description_zh": "Google 核心服务、API 和静态资源域名",
-    "description_en": "Google core services, API and static asset domains",
+    "title_zh": "Google 服务与开发工具",
+    "title_en": "Google Services & Developer Tools",
+    "description_zh": "Google 搜索、Gmail、Drive、Gemini、AI Studio、Antigravity（反重力）、Firebase 和 Go 模块等服务域名",
+    "description_en": "Domains for Google Search, Gmail, Drive, Gemini, AI Studio, Antigravity, Firebase, and Go module services",
     "category": "dev",
     "tags": [
       "google",
-      "search"
+      "search",
+      "gemini",
+      "antigravity",
+      "firebase"
     ]
   },
   "mihomo/intl-dns.list": {
