@@ -1,7 +1,7 @@
 # =============================================
 # Claude / Anthropic 规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-12-24
+# 更新日期: 2026-12-25
 # =============================================
 
 # ---------------------------------------------
@@ -13,8 +13,28 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,anthropic-com.ghost.io
+
+# ---------------------------------------------
+# Anthropic IP 段与 ASN
+# ---------------------------------------------
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+IP-ASN,399358,no-resolve
 
 # ---------------------------------------------
 # 人机验证与风控遥测（共享域名）
@@ -24,6 +44,10 @@ DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,sentry.io
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+DOMAIN-KEYWORD,datadog
+DOMAIN,cdn.usefathom.com
 
 # ---------------------------------------------
 # Intercom - Claude.app 客服支持 (被墙)
@@ -36,7 +60,10 @@ DOMAIN-SUFFIX,intercomassets.com
 # =============================================
 # 规则说明:
 # - DOMAIN-SUFFIX: 匹配域名后缀
+# - DOMAIN-KEYWORD: 匹配域名中的关键词
 # - DOMAIN: 精确匹配完整域名
+# - IP-CIDR / IP-CIDR6: 匹配 IPv4 / IPv6 网段
+# - IP-ASN: 匹配目标 IP 所属的自治系统编号
 # - PROCESS-NAME: 精确匹配进程名
 #
 # 使用方式 (在 mihomo 配置中):
