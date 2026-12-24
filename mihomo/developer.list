@@ -1,7 +1,7 @@
 # =============================================
 # 程序员常用网站规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-12-04
+# 更新日期: 2026-12-24
 # =============================================
 
 # =============================================
@@ -215,7 +215,6 @@ DOMAIN-SUFFIX,supabase.io
 # ---------------------------------------------
 # Cloudflare - CDN/安全服务
 # ---------------------------------------------
-DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,workers.dev
@@ -275,7 +274,6 @@ DOMAIN-SUFFIX,swagger.io
 # ---------------------------------------------
 # Sentry - 错误监控
 # ---------------------------------------------
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sentry-cdn.com
 
 # ---------------------------------------------

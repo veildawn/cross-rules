@@ -1,7 +1,7 @@
 # =============================================
 # Claude / Anthropic 规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-07-15
+# 更新日期: 2026-12-24
 # =============================================
 
 # ---------------------------------------------
@@ -13,6 +13,15 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
+
+# ---------------------------------------------
+# 人机验证与风控遥测（共享域名）
+# ---------------------------------------------
+# 包含人机验证域名 challenges.cloudflare.com
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,sentry.io
 
 # ---------------------------------------------
 # Intercom - Claude.app 客服支持 (被墙)
