@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
+PROCESS-NAME,Claude Helper
 
 # ---------------------------------------------
 # 人机验证与风控遥测（共享域名）
@@ -35,6 +36,7 @@ DOMAIN-SUFFIX,intercomassets.com
 # 规则说明:
 # - DOMAIN-SUFFIX: 匹配域名后缀
 # - DOMAIN: 精确匹配完整域名
+# - PROCESS-NAME: 精确匹配进程名
 #
 # 使用方式 (在 mihomo 配置中):
 # rule-providers:
