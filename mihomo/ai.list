@@ -5,10 +5,11 @@
 # =============================================
 
 # ---------------------------------------------
-# OpenAI - ChatGPT, GPT-4, DALL-E, Whisper 等
+# OpenAI - ChatGPT, Sora, GPT-4, DALL-E, Whisper 等
 # ---------------------------------------------
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,ai.com
