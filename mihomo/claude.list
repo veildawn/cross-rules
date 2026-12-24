@@ -7,13 +7,14 @@
 # ---------------------------------------------
 # Anthropic - Claude AI
 # ---------------------------------------------
+PROCESS-NAME,Claude
+PROCESS-NAME,Claude Helper
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
-PROCESS-NAME,Claude Helper
 
 # ---------------------------------------------
 # 人机验证与风控遥测（共享域名）
