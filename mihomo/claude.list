@@ -10,6 +10,7 @@
 PROCESS-NAME,Claude
 PROCESS-NAME,Claude Helper
 DOMAIN-SUFFIX,anthropic.com
+DOMAIN,anthropic.auth0.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
@@ -28,7 +29,7 @@ DOMAIN-SUFFIX,claudeacademy.com
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,anthropic-com.ghost.io
-DOMAIN,d.aiip.si
+DOMAIN-SUFFIX,aiip.si
 # Google 登录域名统一由 google.list 处理，避免其他应用 OAuth 登录被强制走 Claude 专线
 
 # ---------------------------------------------
