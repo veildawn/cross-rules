@@ -77,6 +77,12 @@ cross-rules/
 | `streaming/tiktok.list` | TikTok 国际版 | ⭐⭐ 简单 |
 | `streaming/bilibili-intl.list` | Bilibili 国际版 | ⭐⭐ 简单 |
 
+## 分流边界约定
+
+- `ai.list` 仅收录 AI 平台专属域名与 GitHub Copilot 接口域名，不收录整个 `github.com`、`azureedge.net` 或 `cloudflare.net`；常规 GitHub 与 Cloudflare 主站由 `developer.list` 处理。
+- `claude.list` 仅收录 Anthropic/Claude 专属域名、精确 IP/ASN、人机验证 `challenges.cloudflare.com` 及精确遥测主机，不收录整个 `cloudflare.com`、`sentry.io`、`datadog` 关键词或 `accounts.google.com`（Google 登录统一由 `google.list` 处理）。
+- `intl-dns.list`、`lan.list`、`google.list` 等网段规则统一带 `no-resolve`，避免 IP 规则触发本地 DNS 预解析。
+
 ## 使用方式
 
 `.list` 文件使用 `behavior: classical` 和 `format: text`。Mihomo 按顺序匹配规则，同时启用以下规则集时请注意顺序。

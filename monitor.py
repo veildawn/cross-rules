@@ -24,7 +24,7 @@ PROXY_HINTS = {
     "expo.dev": ("developer.list", "Expo 开发工具"),
     "anthropic.com": ("claude.list", "Anthropic/Claude"),
     "openai.com": ("ai.list", "OpenAI"),
-    "cloudflare.com": ("cloudflare.list", "Cloudflare"),
+    "cloudflare.com": ("developer.list", "Cloudflare 主站"),
 }
 
 def fetch(path):

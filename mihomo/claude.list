@@ -1,7 +1,7 @@
 # =============================================
 # Claude / Anthropic 规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-12-25
+# 更新日期: 2026-12-26
 # =============================================
 
 # ---------------------------------------------
@@ -29,7 +29,7 @@ DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,anthropic-com.ghost.io
 DOMAIN,d.aiip.si
-DOMAIN,accounts.google.com
+# Google 登录域名统一由 google.list 处理，避免其他应用 OAuth 登录被强制走 Claude 专线
 
 # ---------------------------------------------
 # Anthropic IP 段与 ASN
@@ -41,14 +41,14 @@ IP-ASN,399358,no-resolve
 # ---------------------------------------------
 # 人机验证与风控遥测（共享域名）
 # ---------------------------------------------
-# 包含人机验证域名 challenges.cloudflare.com
-DOMAIN-SUFFIX,cloudflare.com
+# 仅匹配 Claude 人机验证域名，普通 cloudflare.com 由 developer.list 处理
+DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,sentry.io
+# 仅保留 Claude 使用的精确遥测入口，不收录整个 sentry.io 或 datadog 关键词（避免波及其他应用）
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-DOMAIN-KEYWORD,datadog
 DOMAIN,cdn.usefathom.com
 
 # ---------------------------------------------
@@ -73,7 +73,7 @@ DOMAIN-SUFFIX,intercomassets.com
 #   claude:
 #     type: http
 #     behavior: classical
-#     url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/claude.list"
+#     url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/claude.list"
 #     path: ./ruleset/claude.list
 #     interval: 86400
 #

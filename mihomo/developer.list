@@ -217,6 +217,8 @@ DOMAIN-SUFFIX,supabase.io
 # ---------------------------------------------
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,cloudflareinsights.com
+# 常规 Cloudflare 主站与服务；Claude 人机验证 challenges.cloudflare.com 在 claude.list 中优先匹配
+DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,pages.dev
 
@@ -462,7 +464,7 @@ DOMAIN-SUFFIX,webshare.io
 #     type: http
 #     behavior: classical
 #     format: text
-#     url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/developer.list"
+#     url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/developer.list"
 #     path: ./ruleset/developer.list
 #     interval: 86400
 #

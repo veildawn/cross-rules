@@ -1,7 +1,7 @@
 # =============================================
 # AI 网站与工具规则集
 # 适用于 mihomo (Clash.Meta)
-# 更新日期: 2026-12-25
+# 更新日期: 2026-12-26
 # =============================================
 
 # ---------------------------------------------
@@ -24,8 +24,7 @@ DOMAIN,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,azureedge.net
-DOMAIN-SUFFIX,cloudflare.net
+# 仅收录上方列出的 OpenAI 专用 CDN 域名，避免整个 azureedge.net / cloudflare.net 影响其他云服务与站点
 DOMAIN-SUFFIX,browser-intake-datadoghq.com
 
 # ---------------------------------------------
@@ -195,7 +194,11 @@ DOMAIN-SUFFIX,cursor.so
 # GitHub Copilot - AI 代码补全
 # ---------------------------------------------
 DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,github.com
+# 仅收录 GitHub Copilot 专属接口，普通 github.com 统一由 developer.list 处理
+DOMAIN,copilot-api.github.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,default.exp-tas.com
 
 # ---------------------------------------------
 # Codeium / Windsurf - AI 代码补全
@@ -330,7 +333,7 @@ DOMAIN-SUFFIX,manus.ai
 #   ai:
 #     type: http
 #     behavior: classical
-#     url: "https://raw.githubusercontent.com/Ashbaer/cross-rules/main/mihomo/ai.list"
+#     url: "https://raw.githubusercontent.com/veildawn/cross-rules/main/mihomo/ai.list"
 #     path: ./ruleset/ai.list
 #     interval: 86400
 #
