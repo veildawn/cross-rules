@@ -28,6 +28,8 @@ DOMAIN-SUFFIX,claudeacademy.com
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,anthropic-com.ghost.io
+DOMAIN,d.aiip.si
+DOMAIN,accounts.google.com
 
 # ---------------------------------------------
 # Anthropic IP 段与 ASN
